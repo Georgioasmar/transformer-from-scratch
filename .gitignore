@@ -1,0 +1,13 @@
+.idea/
+*.iml
+target/
+build/
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.csv
+data/
+catboost_info/
+*.log

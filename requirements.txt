@@ -1,0 +1,8 @@
+jupyterlab
+numpy
+matplotlib
+torch
+scikit-learn
+pandas
+tqdm
+streamlit
